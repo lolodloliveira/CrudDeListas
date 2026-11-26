@@ -1,4 +1,4 @@
-# 📋 CRUD de Listas
+# CRUD de Listas
 
 > Aplicação web para **organização e gestão de tarefas**, voltada a estudantes e pequenos times. Cada usuário cria listas, adiciona tarefas com prazo, etiquetas e checklists, escreve notas formatadas e pode **compartilhar listas** com outras contas — tudo numa interface fluida, inspirada no app de Notas do iPhone.
 
@@ -9,18 +9,18 @@
 
 ---
 
-## 📑 Sobre o projeto
+## Sobre o projeto
 
 Projeto desenvolvido para a disciplina de **Arquitetura de Software**. O objetivo é uma ferramenta de produtividade que centralize tarefas acadêmicas e pessoais, com foco em **agilidade**, **organização** e **colaboração**.
 
 O sistema implementa um **CRUD completo** (criar, ler, atualizar e excluir) de listas e tarefas, com autenticação de usuário e compartilhamento entre contas. A arquitetura é organizada em camadas (interface, servidor e armazenamento), seguindo o princípio de **separação de responsabilidades**.
 
-> 🔐 Tem **login com sessão salva** (você entra uma vez) e os dados são **isolados por usuário**.
-> 🚧 **Status: protótipo funcional.** Roda sem banco de dados externo (armazenamento em arquivo JSON). Os _schemas_ Mongoose para a versão final já estão em [`src/models`](./src/models).
+> Tem **login com sessão salva** (você entra uma vez) e os dados são **isolados por usuário**.
+> **Status: protótipo funcional.** Roda sem banco de dados externo (armazenamento em arquivo JSON). Os _schemas_ Mongoose para a versão final já estão em [`src/models`](./src/models).
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 **Conta e colaboração**
 - Cadastro e login de usuário (senha protegida com hash SHA-256).
@@ -46,7 +46,7 @@ O sistema implementa um **CRUD completo** (criar, ler, atualizar e excluir) de l
 
 ---
 
-## 🚀 Como usar (passo a passo)
+## Como usar (passo a passo)
 
 1. Crie uma conta na tela inicial (ou faça login).
 2. Clique em **Nova lista**, dê um nome e escolha uma cor.
@@ -57,7 +57,7 @@ O sistema implementa um **CRUD completo** (criar, ler, atualizar e excluir) de l
 
 ---
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 O projeto se divide em três camadas que se comunicam por uma **API REST**:
 
@@ -73,7 +73,7 @@ Fluxo de uma ação: **o usuário clica → o frontend faz um pedido (`fetch`) a
 
 ---
 
-## 🧱 Modelo de domínio
+## Modelo de domínio
 
 | Entidade   | Atributos principais                                   | Papel |
 |------------|--------------------------------------------------------|-------|
@@ -87,7 +87,7 @@ Relacionamentos: um `Usuario` gerencia muitas `Lista`s; uma `Lista` contém muit
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - **Backend:** Node.js + Express
 - **Frontend:** HTML, CSS e JavaScript puro (sem frameworks)
@@ -97,7 +97,7 @@ Relacionamentos: um `Usuario` gerencia muitas `Lista`s; uma `Lista` contém muit
 
 ---
 
-## 📂 Estrutura de pastas
+## Estrutura de pastas
 
 ```
 CruddeListas/
@@ -121,7 +121,7 @@ CruddeListas/
 
 ---
 
-## 🔌 Principais endpoints da API
+## Principais endpoints da API
 
 | Método | Rota | Função |
 |--------|------|--------|
@@ -140,7 +140,7 @@ CruddeListas/
 
 ---
 
-## ✅ Casos de uso atendidos
+## Casos de uso atendidos
 
 | Caso de uso | Status |
 |---|---|
@@ -155,7 +155,7 @@ CruddeListas/
 
 ---
 
-## ▶️ Como rodar localmente
+## Como rodar localmente
 
 Pré-requisito: [Node.js](https://nodejs.org/) 18 ou superior.
 
@@ -168,7 +168,7 @@ Depois abra **http://localhost:3000** no navegador.
 
 ---
 
-## 🗺️ Próximos passos
+## Próximos passos
 
 - [ ] Etiquetas como entidade com cores próprias
 - [ ] Visão "Hoje" / "Atrasadas" agregando tarefas por prazo
@@ -178,12 +178,12 @@ Depois abra **http://localhost:3000** no navegador.
 
 ---
 
-## 👥 Equipe
+## Equipe
 
 Projeto acadêmico da disciplina de Engenharia de Software: Projeto e Desenvolvimento. Integrantes: Augusto Feltrin, Matheus Tresguerras, Lorenzo de Oliveira e Lucas Mendes
 
 ---
 
-## 📄 Licença
+## Licença
 
-Uso acadêmico — MIT.
+Uso acadêmico
